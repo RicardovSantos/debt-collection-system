@@ -1,0 +1,239 @@
+/* css/index.css */
+
+/* Variáveis de cores para facilitar a manutenção */
+:root {
+    --primary-color: #1e3a8a; /* Azul escuro corporativo */
+    --secondary-color: #3b82f6; /* Azul claro */
+    --accent-color: #22c55e; /* Verde WhatsApp / Sucesso */
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --bg-light: #f9fafb;
+    --white: #ffffff;
+    --transition-speed: 0.3s;
+}
+
+/* Reset básico e Rolagem Suave Mágica */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Cria o efeito de deslizamento ao clicar no menu */
+}
+
+body {
+    color: var(--text-dark);
+    line-height: 1.6;
+    padding-top: 70px; /* Espaço para o menu fixo não cobrir o conteúdo */
+}
+
+/* Classes utilitárias */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.text-center { text-align: center; }
+.bg-light { background-color: var(--bg-light); }
+.section { padding: 80px 0; }
+.section-title { font-size: 2.5rem; margin-bottom: 10px; color: var(--primary-color); }
+.section-subtitle { margin-bottom: 40px; color: var(--text-light); }
+
+/* --- NAVEGAÇÃO --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.logo { font-size: 1.5rem; color: var(--primary-color); }
+.logo span { color: var(--secondary-color); }
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: color var(--transition-speed);
+}
+.nav-links a:hover { color: var(--secondary-color); }
+.btn-nav {
+    background: var(--primary-color);
+    color: var(--white) !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+.btn-nav:hover { background: var(--secondary-color); }
+
+/* --- HERO SECTION --- */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white);
+    padding: 120px 0;
+    text-align: center;
+}
+.hero h2 { font-size: 3rem; margin-bottom: 20px; }
+.hero p { font-size: 1.2rem; margin-bottom: 40px; opacity: 0.9; }
+.btn-primary, .btn-secondary, .btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary {
+    background: var(--accent-color);
+    color: var(--white);
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 15px -3px rgba(34, 197, 94, 0.4); }
+
+/* --- CONSULTA --- */
+.consulta-box {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
+}
+.radio-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.radio-group label { cursor: pointer; font-weight: 500; }
+.btn-secondary {
+    background: var(--primary-color);
+    color: var(--white);
+    width: 100%;
+}
+.btn-secondary:hover { background: #152c6b; }
+
+/* --- GRIDS (Sistema de Colunas Moderno) --- */
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 30px; }
+
+/* --- CARDS (Sobre, Serviços, Testemunhos) --- */
+.card {
+    text-align: center;
+}
+.nome-perfil {
+
+    font-size: 1.3rem;
+    
+}
+.card, .service-card, .testimonial-card, .team-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 9px 15px rgba(0,0,0,0.05);
+    transition: transform var(--transition-speed);
+    text-align: center;
+       
+}
+.mvv-icon { /* icon sobre */
+    width: auto;
+    height: auto;
+}
+.container-foto-testimonial {
+    height: auto;
+    width: auto;
+}
+.foto-testimonial {
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
+}
+.card:hover, .service-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
+.card h3, .service-card h4 { color: var(--primary-color); margin-bottom: 15px; font-size: 1.3rem;}
+.card p, .service-card p { color: var(--text-light); }
+
+/* Depoimentos e Equipe */
+.testimonial-card h4, .team-card h4 { margin-bottom: 5px; color: var(--text-dark); }
+.role { display: block; font-size: 1rem; color: var(--secondary-color); margin-bottom: 15px; font-weight: bold; }
+.function { font-size: 0.9rem; margin-bottom: 15px; color: var(--text-light); }
+.testimonial-card p, .quote { font-style: italic; color: var(--text-light); }
+.quote { border-left: 4px solid var(--secondary-color); padding-left: 15px; margin-top: 15px; }
+
+/* --- FORMULÁRIO CONTATO --- */
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+.contact-form {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    font-size: 1rem;
+}
+.form-group input:focus, .form-group select:focus { border-color: var(--secondary-color); }
+.btn-whatsapp { background: var(--accent-color); color: var(--white); width: 100%; gap: 10px;}
+.btn-whatsapp:hover { background: #16a34a; }
+
+/* --- FOOTER --- */
+.footer { background: var(--text-dark); color: var(--white); padding: 60px 0 20px; }
+.footer-grid { display: grid; text-align: center; gap: 15px; margin-bottom: 40px; }
+.footer h3, .footer h4 {font-size: 1.5rem; margin-bottom: 20px; color: var(--white);  }
+.footer p, .footer address { color: #9ca3af; font-style: normal; margin-bottom: 10px; }
+.footer-bottom { border-top: 1px solid #374151; padding-top: 20px; color: #9ca3af; font-size: 0.9rem; }
+
+.icon-contato {
+    height: 40px;
+    width: 40px;        
+}
+.icon-contato:hover { transform: translateY(-3px); box-shadow: 0 10px 15px -3px var(--text-dark); }
+
+/* Responsividade Básico */
+@media (max-width: 768px) {
+    .contact-wrapper { grid-template-columns: 1fr; }
+    .nav-links { display: none; /* Em um projeto real, aqui entra um menu hambúrguer */ }
+}
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    max-width: 100%;
+    border-radius: 50%;
+    background: var(--primary-color, #4f46e5);
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
+}

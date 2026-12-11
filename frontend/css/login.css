@@ -1,0 +1,96 @@
+/* css/login.css */
+
+/* Reset básico para remover margens padrão e definir a fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo da tela inteira, usando Flexbox para centralizar o conteúdo */
+body {
+    background-color: #f3f4f6; /* Fundo cinza claro */
+    height: 100vh; /* Ocupa 100% da altura da tela */
+    display: flex; /* Habilita o Flexbox */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+}
+
+/* O cartão branco do login */
+.login-card {
+    background-color: #ffffff;
+    padding: 2rem; /* Espaçamento interno (aprox 32px) */
+    border-radius: 0.75rem; /* Bordas arredondadas */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* Efeito de sombra (shadow-xl) */
+    width: 100%;
+    max-width: 28rem; /* Largura máxima (max-w-md) */
+}
+
+/* Textos do cabeçalho */
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-header h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1e3a8a; /* Azul escuro */
+}
+
+.login-header p {
+    color: #6b7280; /* Texto cinza */
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Espaçamento entre os elementos do formulário */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* Espaço entre os campos (space-y-6) */
+}
+
+/* Estilos para Labels e Inputs */
+.form-group label {
+    display: block;
+    color: #374151; /* Cinza escuro */
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    border: 1px solid #d1d5db; /* Borda cinza clara */
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    outline: none; /* Remove contorno padrão */
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Efeito ao focar no campo de input */
+.form-group input:focus {
+    border-color: #3b82f6; /* Borda azul */
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5); /* Anel de foco (ring-2) */
+}
+
+/* Estilo do botão */
+.btn-login {
+    width: 100%;
+    background-color: #2563eb; /* Azul base */
+    color: #ffffff;
+    font-weight: bold;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s; /* Transição suave na cor */
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+.btn-login:hover {
+    background-color: #1d4ed8; /* Azul mais escuro no hover */
+}
